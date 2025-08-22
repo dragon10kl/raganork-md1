@@ -2,7 +2,7 @@ const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
-const SESSION = "RGNK~PSgbO3PS";
+const SESSION = "RGNK~eTBcCGFG";
 
 function run(command, options = {}) {
   try {
